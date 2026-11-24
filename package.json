@@ -73,7 +73,7 @@
     "eslint-plugin-prettier": "^5.2.3",
     "happy-dom": "^15.11.7",
     "jiti": "^2.4.2",
-    "jotai": "3.0.0-alpha.0",
+    "jotai": "3.1.0",
     "jotai-effect": "^2.4.0",
     "jotai-family": "^1.0.0",
     "prettier": "^3.4.2",
