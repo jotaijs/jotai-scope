@@ -61,14 +61,14 @@ importers:
         specifier: ^2.4.2
         version: 2.6.1
       jotai:
-        specifier: 3.0.0-alpha.0
-        version: 3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.3)
+        specifier: 3.1.0
+        version: 3.1.0(@types/react@19.2.7)(react@19.2.3)
       jotai-effect:
         specifier: ^2.4.0
-        version: 2.4.1(jotai@3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.3))
+        version: 2.4.1(jotai@3.1.0(@types/react@19.2.7)(react@19.2.3))
       jotai-family:
         specifier: ^1.0.0
-        version: 1.0.1(jotai@3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.3))
+        version: 1.0.1(jotai@3.1.0(@types/react@19.2.7)(react@19.2.3))
       prettier:
         specifier: ^3.4.2
         version: 3.7.4
@@ -1428,9 +1428,9 @@ packages:
     peerDependencies:
       jotai: '>=2.9.0'
 
-  jotai@3.0.0-alpha.0:
-    resolution: {integrity: sha512-g5QiW70SgjIKMuw4js6j2dqHuXIib22qUL68ndCzym2i3RIcee78ftKflGtDJLkH+u1Fykjg4sfCx46+e3nkFA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
+  jotai@3.1.0:
+    resolution: {integrity: sha512-WF8XycAynX1HqDuJuyG8RVqN/oXhXB6ZAbBXkvFt32zlpdlUMZT7I2jRbDqCOP42QCYmuBUiCfpWGl39o1sTfg==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
       '@types/react': '>=18.0.0'
       react: '>=18.0.0'
@@ -3380,15 +3380,15 @@ snapshots:
 
   jiti@2.6.1: {}
 
-  jotai-effect@2.4.1(jotai@3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.3)):
+  jotai-effect@2.4.1(jotai@3.1.0(@types/react@19.2.7)(react@19.2.3)):
     dependencies:
-      jotai: 3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.3)
+      jotai: 3.1.0(@types/react@19.2.7)(react@19.2.3)
 
-  jotai-family@1.0.1(jotai@3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.3)):
+  jotai-family@1.0.1(jotai@3.1.0(@types/react@19.2.7)(react@19.2.3)):
     dependencies:
-      jotai: 3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.3)
+      jotai: 3.1.0(@types/react@19.2.7)(react@19.2.3)
 
-  jotai@3.0.0-alpha.0(@types/react@19.2.7)(react@19.2.3):
+  jotai@3.1.0(@types/react@19.2.7)(react@19.2.3):
     optionalDependencies:
       '@types/react': 19.2.7
       react: 19.2.3
