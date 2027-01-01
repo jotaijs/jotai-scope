@@ -15,6 +15,7 @@ import {
   K,
   INTERNAL_buildStore as buildStore,
   INTERNAL_getBuildingBlocks as getBuildingBlocks,
+  isAbortHandledPerAtom,
 } from '../jotai-compat'
 import type {
   AnyAtom,
@@ -291,6 +292,10 @@ function createPatchedStore(scope: Scope): Store {
       [K.storeGet]: patchStoreFn(source[K.storeGet]),
       [K.storeSet]: patchStoreFn(source[K.storeSet]),
       [K.storeSub]: patchStoreFn(source[K.storeSub]),
+      ...(isAbortHandledPerAtom && {
+        [K.registerAbortHandler]: patchStoreFn(source[K.registerAbortHandler]),
+        [K.abortPromise]: patchStoreFn(source[K.abortPromise]),
+      }),
       [K.enhanceBuildingBlocks]: () => source,
     } satisfies BuildingBlocks)
     return out
