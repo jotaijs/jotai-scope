@@ -23,6 +23,8 @@ if (Number.isNaN(revision)) {
   throw new Error('jotai-compat: unsupported jotai internals revision')
 }
 
+export const isAbortHandledPerAtom = revision >= 5
+
 const api = jt as Record<string, unknown>
 
 type Store = jt.INTERNAL_Store
